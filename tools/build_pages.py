@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1])
 SITE = "https://josh-portfolio.jt3rdegre3.com"
-LINKEDIN = "https://www.linkedin.com/in/josue-tolentino-89b00a185/"
+LINKEDIN = "https://www.linkedin.com/in/josue-tolentino-89b00a185"
 
 ICON_LINKEDIN = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>'
 ICON_MAIL = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 6.5h17v11h-17v-11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>'
@@ -27,7 +27,7 @@ KEYWORDS = ("QHSE Manager, Senior QHSE Manager, HSE Manager, Health and Safety M
 JSON_LD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Josue L. Tolentino Jr.","alternateName":"Josue Tolentino",
 "jobTitle":"QHSE Manager","url":"https://josh-portfolio.jt3rdegre3.com/","image":"https://josh-portfolio.jt3rdegre3.com/profile.jpg",
-"sameAs":["https://www.linkedin.com/in/josue-tolentino-89b00a185/"],
+"sameAs":["https://www.linkedin.com/in/josue-tolentino-89b00a185"],
 "address":{"@type":"PostalAddress","addressLocality":"Blessington","addressRegion":"Co. Wicklow","addressCountry":"IE"},
 "knowsAbout":["QHSE Management","ISO 45001","ISO 14001","ISO 9001","HSE Auditing","Risk Management","Construction Safety","Oil and Gas HSE","EPC Safety Management","Quarrying Safety"],
 "hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Qualifi Level 7 International Diploma in Occupational Health and Safety Management"},
@@ -299,7 +299,7 @@ My expertise spans strategic QHSE leadership, risk management, regulatory compli
         <li><strong>Location</strong><span id="about-location">Blessington, Co. Wicklow, Ireland</span></li>
         <li><strong>Experience</strong><span id="about-experience">17+ years</span></li>
         <li><strong>Current role</strong><span>QHSE Manager, Quarrying Operations</span></li>
-        <li><strong>LinkedIn</strong><span id="about-linkedin"><a href="https://www.linkedin.com/in/josue-tolentino-89b00a185/" target="_blank" rel="noopener noreferrer">View profile</a></span></li>
+        <li><strong>LinkedIn</strong><span id="about-linkedin"><a href="https://www.linkedin.com/in/josue-tolentino-89b00a185" target="_blank" rel="noopener noreferrer">View profile</a></span></li>
       </ul>
     </div>
   </section>
@@ -507,7 +507,7 @@ CONTACT = page_hero("Let's Connect", "Open to verified recruiters, employers, pr
           <p class="contact-intro">Send a short note about the role, project or opportunity and I will get back to you.</p>
           <ul class="about-facts">
             <li><strong>Location</strong><span id="contact-location">Blessington, Co. Wicklow, Ireland</span></li>
-            <li><strong>LinkedIn</strong><span id="contact-linkedin"><a href="https://www.linkedin.com/in/josue-tolentino-89b00a185/" target="_blank" rel="noopener noreferrer">View profile</a></span></li>
+            <li><strong>LinkedIn</strong><span id="contact-linkedin"><a href="https://www.linkedin.com/in/josue-tolentino-89b00a185" target="_blank" rel="noopener noreferrer">View profile</a></span></li>
           </ul>
           <p class="privacy-note">My resume, email and phone details are shared directly with verified recruiters and employers.</p>
         </div>
